@@ -11,7 +11,7 @@ This guide is intended to guide you through the setup of a linux system to commu
 ## A Note of Caution
 A modern vehicle is a computer attached to a complex and mobile physical system. Misuse of vehicle cybersecurity techniques may create situations which are dangerous to yourself or others. Exercise extreme caution with the techniques described here, and never attempt the steps described while on public roads.
 ## Special Thanks
-Special thank you to Craig Smith (@OpenGarages), the author of the Car Hackers Handbook, for which this guide was intended to serve as supporting material. For more information about this excellent resource visit [http://opengarages.org/handbook/](http://opengarages.org/handbook/). 
+Special thank you to Craig Smith (@OpenGarages) @OpenGarages, the author of the Car Hackers Handbook, for which this guide was intended to serve as supporting material. For more information about this excellent resource visit [http://opengarages.org/handbook/](http://opengarages.org/handbook/). 
 ## Hardware Requirements
 The examples below use the excellent CANTact created by Eric Evenchick (@ericevenchick), an open source CAN to USB interface. For more information, visit [http://linklayer.github.io/cantact/](http://linklayer.github.io/cantact/). 
 ## Linux Requirements
