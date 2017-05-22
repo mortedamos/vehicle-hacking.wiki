@@ -70,7 +70,7 @@ Sample output of cansniffer. It works! Recently changed values are highlighted i
 Common Pitfalls
 1.	Make sure that the pin-out is set correctly on your CANtact. For most American made vehicles the 3-5-1 pin configuration will match the physical pinout configuration of the target vehicle. Other pin configurations may be needed for European or Japanese manufactured vehicles.
 
- 
+![](https://www.obd2allinone.com/graphics/pinout.jpg) 
 Source: https://www.obd2allinone.com/products/obd2cable.asp
 
 2.	Make sure that the correct CAN bus baud rate and speed are set. For CAN-H connections you will want to the –s6 option, which corresponds to 500kbps. See page 39 of the Car Hackers Handbook for more information.
