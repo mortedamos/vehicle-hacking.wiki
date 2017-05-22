@@ -1,1 +1,49 @@
-placeholder
+# Virtual CAN Interface Setup
+
+## Install can-utils
+
+    sudo apt-get update
+    sudo apt-get install can-utils
+
+## Load Kernel Modules
+
+You will need to ensure your kernel has the CAN modules enabled. This is done with the `modprobe` command.
+
+For physical CAN devices:
+
+    sudo modprobe can
+
+For virtual CAN devices:
+
+    sudo modprobe vcan
+
+## Add and Test Virtual CAN Device
+
+Add the virtual CAN device and enable it with the following commands:
+
+    sudo ip link add dev vcan0 type vcan
+    sudo ip link set up vcan0
+
+At this point the virtual CAN device should be up and running. Let’s test it…
+
+Open two terminal windows. The first window will watch for CAN traffic. In terminal window 1 type:
+
+    candump vcan0
+
+The second terminal window will send traffic, which will be displayed by the first window. In terminal window 2 type:
+
+    cansend vcan0 123#DEADBEEF
+
+If everything is set up correctly you should see the CAN frame from terminal window 2 arrive in terminal window 1.
+
+To generate continuous stream of random CAN traffic, type the following in terminal 2:
+
+    cangen vcan0
+
+You should see a stream of random CAN data arrive in terminal 1. 
+
+## Note of Caution
+
+I don’t recommend running this command against a real vehicle during later exercises, as there is no telling what the random traffic this command generates will do to the target vehicle.
+
+The Car Hackers Handbook has an excellent summary of can-utils commands on page 41. Give a few of them a try. Observe the traffic you send and receive. Try creating a log file of some sample CAN commands.  Familiarize yourself with can-utils. It is much safer and easier to do this with a virtual device than an actual physical vehicle.
