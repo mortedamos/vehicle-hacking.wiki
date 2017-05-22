@@ -1,5 +1,4 @@
 # Vehicle Hacking Setup Guide
-Shawn Nicolen
 
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/CAN-Bus-frame_in_base_format_without_stuffbits.svg/2000px-CAN-Bus-frame_in_base_format_without_stuffbits.svg.png)
  
