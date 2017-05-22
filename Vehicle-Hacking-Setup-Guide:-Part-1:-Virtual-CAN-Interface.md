@@ -48,4 +48,6 @@ I don’t recommend running the `cangen` command against a real vehicle during l
 
 ## Further Study
 
-The Car Hackers Handbook has an excellent summary of can-utils commands on page 41. Give a few of them a try. Observe the traffic you send and receive. Try creating a log file of some sample CAN commands.  Familiarize yourself with can-utils. It is much safer and easier to do this with a virtual device than an actual physical vehicle.
+The Car Hackers Handbook by Craig Smith (@zombieCraig) has an excellent summary of `can-utils` commands on page 41. Give a few of them a try. Observe the traffic you send and receive. Try creating a log file of some sample CAN commands by writing commands to standard output.  
+
+Familiarize yourself with `can-utils`. It is much safer and easier to do this with a virtual device than an actual physical vehicle.
