@@ -20,7 +20,7 @@ Plug the CANtact device into the computer’s USB port and determine the device 
 
 The output of this command should look something like this:
 
-<IMAGE FORTHCOMING>
+**IMAGE FORTHCOMING**
  
 _Sample output of dmesg after plugging in the CANtact. The name assigned to this device is highlighted._
 
