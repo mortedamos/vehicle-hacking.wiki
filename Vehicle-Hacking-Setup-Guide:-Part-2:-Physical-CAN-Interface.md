@@ -20,19 +20,19 @@ Plug the CANtact device into the computer’s USB port and determine the device 
 
 The output of this command should look something like this:
 
-
+<IMAGE FORTHCOMING>
  
-Sample output of dmesg after plugging in the CANtact. The name assigned to this device is highlighted.
+_Sample output of dmesg after plugging in the CANtact. The name assigned to this device is highlighted._
 
-5.	Observing the output of the dmesg command I found that my CANtact device was registered as ttyACM0. 
+Observing the output of the dmesg command I found that my CANtact device was registered as _ttyACM0_. 
 
-You could also follow the results to syslog to see the name of the device.
+You could also follow the results of recent syslog entries to see the name of the device.
 
-tail -f /var/log/syslog
+    tail -f /var/log/syslog
 
-6.	Next, we will create a serial can device link to this device hardware. This can be done as a daemon or directly via interactive session. In Linux a daemon is, “a type of program on Unix-like operating systems that runs unobtrusively in the background, rather than under the direct control of a user, waiting to be activated by the occurrence of a specific event or condition.” (http://www.linfo.org/daemon.html)
+Next we will create a serial can device link to this device hardware. This can be done as a daemon or directly via interactive session. In Linux a daemon is, “a type of program on Unix-like operating systems that runs unobtrusively in the background, rather than under the direct control of a user, waiting to be activated by the occurrence of a specific event or condition.” (http://www.linfo.org/daemon.html)
 
-In these examples <CANtact device> would be replaced with my device name, ttyACM0, the name of the device as we saw in /dev. 
+In the following examples \<CANtact device\> would be replaced with my device name, ttyACM0, the name of the device as we saw in /dev. 
 
 The slcand command connects the serial CAN device as a daemon while slcan_attach will attach the device directly. The specifics of the command below are detailed in the Car Hackers Handbook, page 39.
 
@@ -78,7 +78,8 @@ _Source: [https://www.obd2allinone.com/products/obd2cable.asp](https://www.obd2a
 3.	If you unplug and re-plug the CANtact into the usb port you may need to check /dev for a new device name (usually incremented by 1) and walk through the CANtact set up process all over again using the new device name.
 4.	When in doubt unplug everything and reboot.
  
-References
+## References
+
 1.	http://elinux.org/Bringing_CAN_interface_up
 2.	https://discuss.cantact.io/t/has-anyone-gotten-their-cantact-to-work/37
 3.	https://discuss.cantact.io/t/using-can-utils/24
