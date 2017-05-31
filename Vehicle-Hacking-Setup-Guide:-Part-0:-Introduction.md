@@ -24,7 +24,7 @@ All of the examples herein assume you have a fresh install of Linux and a readil
 #### Ubuntu
 The examples given in this document were created with a fresh install of Ubuntu 14.04.4. 
 #### Mint
-Since Mint is based on Ubuntu the examples given below should work without issue.
+Since Mint is based on Ubuntu the examples given here have been tested and should work without issue.
 #### Kali
-It is possible to use the steps below on Kali Linux but you will need to update your apt-get repositories to be able to use the packages mentioned below. A tool called Katoolin can be used to do so and is available at: [https://github.com/LionSec/katoolin](https://github.com/LionSec/katoolin).
+It is possible to use the steps in this guide with Kali Linux but you will need to update your apt-get repositories to be able to use the packages mentioned here. A tool called Katoolin can be used to do so and is available at: [https://github.com/LionSec/katoolin](https://github.com/LionSec/katoolin).
 
