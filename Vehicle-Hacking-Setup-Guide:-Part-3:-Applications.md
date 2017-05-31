@@ -78,13 +78,19 @@ Before running Kayak make sure that SocketCanD is running and attached to a live
 
 ## ICSIM
 
-For this exercise you can use the keyboard or joytstick to generate simulated CAN traffic. 
+ICSIM is a fun application written by Craig Smith (@zombieCraig) that allowed you to use the keyboard or joytstick to generate simulated CAN traffic. 
+
+### Joystick Setup
+
+If you want to use a joystick you will need to add joystick support.
 
     sudo apt-get install joystick
 
 Jstest-gtk is a program that can be used to calibrate the joystick
 
    sudo apt-get install jstest-gtk
+
+### Installing ICSIM
 
 ICSim will require a few libraries to run:
 
