@@ -52,14 +52,14 @@ Then to build it you will need Apache Maven, a build manager for java projects:
 
     sudo apt-get install maven
 
-Finally, you can built the project:
+Finally, you can build the project:
 
     cd Kayak
     mvn clean package
 
 To run Kayak you can find the executable in: 
 
-Kayak/application/target/kayal/bin/kayak
+    Kayak/application/target/kayal/bin/kayak
 
 ### Install Kayak From Binary
 
