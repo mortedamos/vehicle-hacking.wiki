@@ -1,5 +1,7 @@
 # Virtual CAN Interface Setup
 
+Linux has had support for CAN bus since [April of 2008](https://kernelnewbies.org/Linux_2_6_25#Controller_area_network_.28CAN.29_protocol_support), including a virtual layer which makes it easy to learn the basics. With a few steps support for CAN can be enabled.
+
 ## Install can-utils
 
     sudo apt-get update
