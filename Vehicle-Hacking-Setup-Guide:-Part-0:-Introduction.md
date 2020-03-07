@@ -14,7 +14,7 @@ A modern vehicle is a computer attached to a complex and mobile physical system.
 ## Requirements
 
 ### Reading
-The 2016 edition of the Car Hackers Handbook by Craig Smith (Twitter: @OpenGarages, GitHub: @zombieCraig) is an excellent resource for which this guide was intended to serve as supporting material. For more information visit [http://opengarages.org/handbook/](http://opengarages.org/handbook/). 
+The 2016 edition of the Car Hackers Handbook by Craig Smith (Twitter: @OpenGarages, GitHub: @zombieCraig) is an excellent resource for which this guide was intended to serve as supporting material. The Car Hackers Handbook is available for free at [http://opengarages.org/handbook/](http://opengarages.org/handbook/). 
 
 ### Hardware
 The examples below use the excellent CANTact created by Eric Evenchick (Twitter: @ericevenchick), an open source CAN to USB interface. For more information, visit [http://linklayer.github.io/cantact/](http://linklayer.github.io/cantact/) or [https://github.com/linklayer](https://github.com/linklayer). 
