@@ -4,7 +4,7 @@ There are a wide variety of options for a physical interface to CAN bus.
 
 ## CANTact
 
-Most of theexamples given in this guide use a device called CANTact, a serial hardware device plugged into our computer via USB. The CANTact is produced by [Eric Evenchick](https://www.evenchick.com/) and can be found at:
+Most of the examples given in this guide use a device called CANTact, a serial hardware device plugged into our computer via USB. The CANTact is produced by [Eric Evenchick](https://www.evenchick.com/) and can be found at:
 
 https://wiki.linklayer.com/index.php/CANtact
 
@@ -14,7 +14,7 @@ https://www.sparkfun.com/products/10087
 
 ## BSides Scotland 2019 / Car Hacking Village UK Badge
 
-This hardware, but @mintynet was made available at [BSides Scotland](https://www.bsidesscotland.org.uk/) 
+This hardware, by Ian Tabor [@mintynet](https://github.com/mintynet) and was made available at [BSides Scotland](https://www.bsidesscotland.org.uk/). Since it is Arduino based it presents some interesting opportunities for writing scripts that execute when the device boots.
 
 ## Enable CAN Modules in Kernel
 
