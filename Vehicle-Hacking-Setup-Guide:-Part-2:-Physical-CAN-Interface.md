@@ -1,6 +1,8 @@
 # Physical CAN Interface Setup
 
-Setup of a physical device, in this example a CANtact, is a little different than the setup of a virtual device. In this case we are using a serial hardware device plugged into our computer via USB.
+Setup of a physical device is a little different than the setup of a virtual device. In this case we are using a serial hardware device plugged into our computer via USB called a CANTact by [Eric Evenchick](https://www.evenchick.com/)
+
+https://wiki.linklayer.com/index.php/CANtact
 
 ## Enable CAN Modules in Kernel
 
