@@ -18,5 +18,5 @@ https://www.sparkfun.com/products/10087
 
 ![BSides Scotland Car Hacking Village UK Badge](https://raw.githubusercontent.com/mortedamos/vehicle-hacking/master/img/hardware_bsides_scot.jpg)
 
-This hardware, by Ian Tabor [@mintynet](https://github.com/mintynet) and was made available at [BSides Scotland](https://www.bsidesscotland.org.uk/). Since it is Arduino based it presents some interesting opportunities for writing scripts that execute when the device boots.
+This hardware, by Ian Tabor [@mintynet](https://github.com/mintynet), was made available at [BSides Scotland](https://www.bsidesscotland.org.uk/). Since it is Arduino based it presents some interesting opportunities for writing scripts that execute when the device boots.
 
