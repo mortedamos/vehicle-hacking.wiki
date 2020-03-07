@@ -4,6 +4,10 @@ Setup of a physical device is a little different than the setup of a virtual dev
 
 https://wiki.linklayer.com/index.php/CANtact
 
+To interface with a vehicle using the CANTact you will also need a DB9 to OBD-II connector, such as the one available at:
+
+https://www.sparkfun.com/products/10087
+
 ## Enable CAN Modules in Kernel
 
 You will need to ensure your kernel has the CAN modules enabled. This is done with `modprobe`:
