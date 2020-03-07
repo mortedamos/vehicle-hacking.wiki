@@ -1,6 +1,6 @@
 # Physical CAN Interface Setup
 
-Setup of a physical device is a little different than the setup of a virtual device. In this case we are using a serial hardware device plugged into our computer via USB called a CANTact by [Eric Evenchick](https://www.evenchick.com/)
+Setup of a physical device is a little different than the setup of a virtual device. In this case we are using a serial hardware device plugged into our computer via USB called a CANTact. The CANTact is prodiced by [Eric Evenchick](https://www.evenchick.com/) and can be found at:
 
 https://wiki.linklayer.com/index.php/CANtact
 
