@@ -1,12 +1,20 @@
-# Physical CAN Interface Setup
+# Hardware
 
-Setup of a physical device is a little different than the setup of a virtual device. In this case we are using a serial hardware device plugged into our computer via USB called a CANTact. The CANTact is produced by [Eric Evenchick](https://www.evenchick.com/) and can be found at:
+There are a wide variety of options for a physical interface to CAN bus.
+
+## CANTact
+
+Most of theexamples given in this guide use a device called CANTact, a serial hardware device plugged into our computer via USB. The CANTact is produced by [Eric Evenchick](https://www.evenchick.com/) and can be found at:
 
 https://wiki.linklayer.com/index.php/CANtact
 
 To interface with a vehicle using the CANTact you will also need a DB9 to OBD-II connector, such as the one available at:
 
 https://www.sparkfun.com/products/10087
+
+## BSides Scotland 2019 / Car Hacking Village UK Badge
+
+This hardware, but @mintynet was made available at [BSides Scotland](https://www.bsidesscotland.org.uk/) 
 
 ## Enable CAN Modules in Kernel
 
