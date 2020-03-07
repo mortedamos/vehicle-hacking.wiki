@@ -17,6 +17,8 @@ For virtual CAN devices:
 
     sudo modprobe vcan
 
+Note that if CAN modules are successfully installed you may not see any output from these commands. No output from the commands also means no errors, so you are good to proceed.
+
 ## Add and Test Virtual CAN Device
 
 Add the virtual CAN device and enable it with the following commands:
