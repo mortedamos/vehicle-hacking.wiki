@@ -6,7 +6,7 @@ There are a wide variety of options for a physical interface to CAN bus.
 
 ![CANTact](https://raw.githubusercontent.com/mortedamos/vehicle-hacking/master/img/hardware_cantact.jpg)
 
-The examples given in this guide use a device called CANTact, a serial hardware device plugged into our computer via USB. The CANTact is produced by [Eric Evenchick](https://www.evenchick.com/) and can be found at:
+The setup instructions and examples given in this guide use a device called CANTact, a serial hardware device plugged into our computer via USB. The CANTact is produced by [Eric Evenchick](https://www.evenchick.com/) and can be found at:
 
 https://wiki.linklayer.com/index.php/CANtact
 
