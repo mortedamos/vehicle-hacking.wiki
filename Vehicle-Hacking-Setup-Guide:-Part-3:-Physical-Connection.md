@@ -2,7 +2,7 @@
 
 ## Enable CAN Modules in Kernel
 
-You will need to ensure your kernel has the CAN modules enabled. This is done with `modprobe`:
+You will need to ensure your linux kernel has the CAN modules enabled. This is done with `modprobe`:
 
     sudo modprobe can
 
