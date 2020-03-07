@@ -23,6 +23,8 @@ The examples below use the excellent CANTact created by Eric Evenchick (Twitter:
 All of the examples herein assume you have a fresh install of Linux and a readily available direct internet connection.
 #### Ubuntu
 The examples given in this document were created with a fresh install of Ubuntu 14.04.4. 
+#### Raspbian
+The portability and small form factor of Raspberry Pi makes it an appealing choice for vehicle hacking. The instructions given in these documents are verified to work on Raspbian 9. 
 #### Mint
 Since Mint is based on Ubuntu the examples given here have been tested and should work without issue.
 #### Kali
