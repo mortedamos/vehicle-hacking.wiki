@@ -4,7 +4,7 @@ There are a wide variety of options for a physical interface to CAN bus.
 
 ## CANTact
 
-Most of the examples given in this guide use a device called CANTact, a serial hardware device plugged into our computer via USB. The CANTact is produced by [Eric Evenchick](https://www.evenchick.com/) and can be found at:
+The examples given in this guide use a device called CANTact, a serial hardware device plugged into our computer via USB. The CANTact is produced by [Eric Evenchick](https://www.evenchick.com/) and can be found at:
 
 https://wiki.linklayer.com/index.php/CANtact
 
