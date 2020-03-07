@@ -42,7 +42,7 @@ To generate continuous stream of random CAN traffic, type the following in termi
 
     cangen vcan0
 
-You should see a stream of random CAN data arrive in terminal 1. 
+You should see a stream of random CAN data arrive in terminal 1. To stop sending random CAN traffic from this terminal hit Control C to terminate the program.
 
 ### Note of Caution
 
